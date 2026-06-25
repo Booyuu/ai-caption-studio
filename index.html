@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AI Caption Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Prototype</p>
+      <h1>AI Caption Studio</h1>
+      <p>Generate short-form video hooks and caption structures for product marketing.</p>
+    </section>
+
+    <section class="panel">
+      <label>Product name <input id="product" value="NovaStudio"></label>
+      <label>Target audience <input id="audience" value="Web3 founders and fintech marketing teams"></label>
+      <label>Tone
+        <select id="tone">
+          <option>Premium and confident</option>
+          <option>Friendly and educational</option>
+          <option>Direct and conversion-focused</option>
+        </select>
+      </label>
+      <label>Key features <textarea id="features">AI video production, onboarding explainers, market content workflow</textarea></label>
+      <button id="generate">Generate captions</button>
+    </section>
+
+    <section class="panel">
+      <h2>Output</h2>
+      <pre id="output">Click generate to create caption ideas.</pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
